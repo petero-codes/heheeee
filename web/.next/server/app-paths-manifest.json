@@ -1,0 +1,7 @@
+{
+  "/generators/id-cards/page": "app/generators/id-cards/page.js",
+  "/generator/page": "app/generator/page.js",
+  "/generators/drivers-license/page": "app/generators/drivers-license/page.js",
+  "/generators/passports/page": "app/generators/passports/page.js",
+  "/generators/residence-permit/page": "app/generators/residence-permit/page.js"
+}

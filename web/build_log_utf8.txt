@@ -1,0 +1,57 @@
+﻿
+> devbarcode-web@1.0.0 build
+> next build
+
+node.exe : 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (:  
+  String) [], RemoteExc   
+ eption
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+> Build error occurred
+Error: Configuring 
+Next.js via 
+'next.config.ts' is not 
+supported. Please replace 
+the file with 
+'next.config.js' or 
+'next.config.mjs'.
+    at loadConfig (C:\User
+s\Administrator\Documents\
+projo\pdf417\web\node_modu
+les\next\dist\server\confi
+g.js:787:19)
+    at async 
+Span.traceAsyncFn (C:\User
+s\Administrator\Documents\
+projo\pdf417\web\node_modu
+les\next\dist\trace\trace.
+js:154:20)
+    at async C:\Users\Admi
+nistrator\Documents\projo\
+pdf417\web\node_modules\ne
+xt\dist\build\index.js:358
+:28
+    at async 
+Span.traceAsyncFn (C:\User
+s\Administrator\Documents\
+projo\pdf417\web\node_modu
+les\next\dist\trace\trace.
+js:154:20)
+    at async build (C:\Use
+rs\Administrator\Documents
+\projo\pdf417\web\node_mod
+ules\next\dist\build\index
+.js:352:9)
+
